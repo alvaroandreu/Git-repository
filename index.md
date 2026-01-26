@@ -1,3 +1,9 @@
-# Mi Portfolio de Data Science
+# 👋 Hola, soy Álvaro
 
-Hola, este es mi portfolio en construcción.
+Soy estudiante de **Data Science** y este es mi portfolio.
+
+## 🧠 Sobre mí
+Me interesa el análisis de datos, machine learning y visualización.
+
+## 📂 Proyectos
+Próximamente…
